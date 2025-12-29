@@ -1,0 +1,41 @@
+{
+  "name": "labh-billing-express",
+  "version": "1.0.0",
+  "description": "A billing system application built with Node.js, Express.js, and MongoDB.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:prod": "NODE_ENV=production node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "setup:admin": "node src/scripts/createAdminUser.js",
+    "setup:settings": "node src/scripts/createDefaultSettings.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.10.9",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node18": "^18.2.5",
+    "eslint": "^7.11.0",
+    "jest": "^26.6.3",
+    "nodemon": "^2.0.4",
+    "prettier": "^2.2.1"
+  },
+  "keywords": [
+    "billing",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
